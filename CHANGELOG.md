@@ -22,6 +22,7 @@ Electra fork of upstream v2.2.4.
 
 * Changes
   * Add openocd, for flashing our STM microcontroller
+  * Add iperf3 and iw, for wifi debugging
 
 ## v2.2.4
 
