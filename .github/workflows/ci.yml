@@ -58,7 +58,7 @@ jobs:
         uses: ./.actions/deploy-package
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          publish-to-hex: true
+          publish-to-hex: false
           otp-version: ${{ env.OTP_VERSION }}
           elixir-version: ${{ env.ELIXIR_VERSION }}
           nerves-bootstrap-version: ${{ env.NERVES_BOOTSTRAP_VERSION }}
